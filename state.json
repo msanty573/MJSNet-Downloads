@@ -2,51 +2,51 @@
  "assets": {
   "MJSNet-Setup-arm64.exe": {
    "count": 1,
-   "id": 794003701,
-   "uploaded": "2026-11-26T02:26:44Z",
-   "version": "1.2.3"
+   "id": 810554341,
+   "uploaded": "2026-11-30T01:07:01Z",
+   "version": null
   },
   "MJSNet-Setup-x64.exe": {
    "count": 1,
-   "id": 794007735,
-   "uploaded": "2026-11-26T02:28:15Z",
-   "version": "1.2.3"
+   "id": 810691436,
+   "uploaded": "2026-11-30T01:58:19Z",
+   "version": null
   },
   "MJSNet-linux-aarch64.tar.gz": {
    "count": 1,
-   "id": 794004104,
-   "uploaded": "2026-11-26T02:26:59Z",
-   "version": "1.2.3"
+   "id": 810553150,
+   "uploaded": "2026-11-30T01:07:15Z",
+   "version": null
   },
   "MJSNet-linux-x86_64.tar.gz": {
    "count": 1,
-   "id": 794006999,
-   "uploaded": "2026-11-26T02:27:53Z",
-   "version": "1.2.3"
+   "id": 810554644,
+   "uploaded": "2026-11-30T01:07:07Z",
+   "version": null
   },
   "MJSNet-macOS-arm64.dmg": {
-   "count": 0,
-   "id": 802861439,
-   "uploaded": "2026-11-28T02:13:58Z",
-   "version": "1.2.4"
+   "count": 1,
+   "id": 810547580,
+   "uploaded": "2026-11-30T01:04:22Z",
+   "version": null
   },
   "MJSNet-macOS-x86_64.dmg": {
-   "count": 0,
-   "id": 802867626,
-   "uploaded": "2026-11-28T02:16:22Z",
-   "version": "1.2.4"
+   "count": 1,
+   "id": 810625616,
+   "uploaded": "2026-11-30T01:34:08Z",
+   "version": null
   },
   "MJSNet-windows-arm64-portable.zip": {
-   "count": 1,
-   "id": 794003699,
-   "uploaded": "2026-11-26T02:26:45Z",
-   "version": "1.2.3"
+   "count": 0,
+   "id": 810554344,
+   "uploaded": "2026-11-30T01:07:03Z",
+   "version": null
   },
   "MJSNet-windows-x64-portable.zip": {
    "count": 1,
-   "id": 794007732,
-   "uploaded": "2026-11-26T02:28:19Z",
-   "version": "1.2.3"
+   "id": 810691433,
+   "uploaded": "2026-11-30T01:58:21Z",
+   "version": null
   },
   "OmniNet-Setup-arm64.exe": {
    "count": 1,
@@ -97,28 +97,28 @@
    "version": "1.1.1"
   },
   "mjsnet.el10.aarch64.rpm": {
-   "count": 1,
-   "id": 794004101,
-   "uploaded": "2026-11-26T02:26:57Z",
-   "version": "1.2.3"
+   "count": 0,
+   "id": 810553148,
+   "uploaded": "2026-11-30T01:07:12Z",
+   "version": null
   },
   "mjsnet.el10.x86_64.rpm": {
    "count": 1,
-   "id": 794007000,
-   "uploaded": "2026-11-26T02:27:51Z",
-   "version": "1.2.3"
+   "id": 810554643,
+   "uploaded": "2026-11-30T01:07:06Z",
+   "version": null
   },
   "mjsnet.ubuntu.amd64.deb": {
    "count": 1,
-   "id": 794004226,
-   "uploaded": "2026-11-26T02:26:56Z",
-   "version": "1.2.3"
+   "id": 810553415,
+   "uploaded": "2026-11-30T01:06:35Z",
+   "version": null
   },
   "mjsnet.ubuntu.arm64.deb": {
-   "count": 1,
-   "id": 794002593,
-   "uploaded": "2026-11-26T02:26:13Z",
-   "version": "1.2.3"
+   "count": 0,
+   "id": 810551786,
+   "uploaded": "2026-11-30T01:06:04Z",
+   "version": null
   },
   "omninet.el10.aarch64.rpm": {
    "count": 1,
@@ -146,51 +146,51 @@
   },
   "update-linux-aarch64-deb.json": {
    "count": 1,
-   "id": 794002809,
-   "uploaded": "2026-11-26T02:26:16Z",
-   "version": "1.2.3"
+   "id": 810552595,
+   "uploaded": "2026-11-30T01:06:07Z",
+   "version": null
   },
   "update-linux-aarch64.json": {
    "count": 1,
-   "id": 794004552,
-   "uploaded": "2026-11-26T02:27:01Z",
-   "version": "1.2.3"
+   "id": 810555446,
+   "uploaded": "2026-11-30T01:07:18Z",
+   "version": null
   },
   "update-linux-x86_64-deb.json": {
    "count": 1,
-   "id": 794004461,
-   "uploaded": "2026-11-26T02:26:59Z",
-   "version": "1.2.3"
+   "id": 810553968,
+   "uploaded": "2026-11-30T01:06:39Z",
+   "version": null
   },
   "update-linux-x86_64.json": {
-   "count": 1,
-   "id": 794007445,
-   "uploaded": "2026-11-26T02:27:55Z",
-   "version": "1.2.3"
+   "count": 2,
+   "id": 810555220,
+   "uploaded": "2026-11-30T01:07:10Z",
+   "version": null
   },
   "update-macos-arm64.json": {
    "count": 1,
-   "id": 802861888,
-   "uploaded": "2026-11-28T02:14:01Z",
-   "version": "1.2.4"
+   "id": 810548012,
+   "uploaded": "2026-11-30T01:04:25Z",
+   "version": null
   },
   "update-macos-x86_64.json": {
-   "count": 0,
-   "id": 802867907,
-   "uploaded": "2026-11-28T02:16:25Z",
-   "version": "1.2.4"
+   "count": 1,
+   "id": 810626039,
+   "uploaded": "2026-11-30T01:34:11Z",
+   "version": null
   },
   "update-windows-arm64.json": {
    "count": 1,
-   "id": 794004015,
-   "uploaded": "2026-11-26T02:26:48Z",
-   "version": "1.2.3"
+   "id": 810555025,
+   "uploaded": "2026-11-30T01:07:06Z",
+   "version": null
   },
   "update-windows-x64.json": {
    "count": 1,
-   "id": 794008448,
-   "uploaded": "2026-11-26T02:28:22Z",
-   "version": "1.2.3"
+   "id": 810691914,
+   "uploaded": "2026-11-30T01:58:23Z",
+   "version": null
   }
  },
  "history": [
@@ -236,50 +236,58 @@
   },
   {
    "date": "2026-11-30",
-   "downloads": 103,
-   "update_checks": 59
+   "downloads": 112,
+   "update_checks": 68
   }
  ],
  "retired": {
   "MJSNet-Setup-arm64.exe": {
    "1.2.0": 3,
-   "1.2.2": 1
+   "1.2.2": 1,
+   "1.2.3": 1
   },
   "MJSNet-Setup-x64.exe": {
    "1.2.0": 3,
    "1.2.1": 0,
-   "1.2.2": 1
+   "1.2.2": 1,
+   "1.2.3": 1
   },
   "MJSNet-linux-aarch64.tar.gz": {
    "1.2.0": 3,
    "1.2.1": 0,
-   "1.2.2": 1
+   "1.2.2": 1,
+   "1.2.3": 1
   },
   "MJSNet-linux-x86_64.tar.gz": {
    "1.2.0": 3,
    "1.2.1": 0,
-   "1.2.2": 1
+   "1.2.2": 1,
+   "1.2.3": 1
   },
   "MJSNet-macOS-arm64.dmg": {
    "1.2.0": 4,
    "1.2.2": 2,
    "1.2.3": 1,
+   "1.2.4": 0,
    "unknown": 0
   },
   "MJSNet-macOS-x86_64.dmg": {
    "1.2.0": 3,
    "1.2.1": 0,
    "1.2.2": 1,
-   "1.2.3": 1
+   "1.2.3": 1,
+   "1.2.4": 0
   },
   "MJSNet-windows-arm64-portable.zip": {
    "1.2.0": 3,
-   "1.2.2": 1
+   "1.2.2": 1,
+   "1.2.3": 1
   },
   "MJSNet-windows-x64-portable.zip": {
    "1.2.0": 3,
    "1.2.1": 0,
-   "1.2.2": 1
+   "1.2.2": 1,
+   "1.2.3": 1
   },
   "OmniNet-Setup-arm64.exe": {
    "1.0.0": 1,
@@ -315,22 +323,26 @@
   "mjsnet.el10.aarch64.rpm": {
    "1.2.0": 3,
    "1.2.1": 0,
-   "1.2.2": 1
+   "1.2.2": 1,
+   "1.2.3": 1
   },
   "mjsnet.el10.x86_64.rpm": {
    "1.2.0": 3,
    "1.2.1": 0,
-   "1.2.2": 1
+   "1.2.2": 1,
+   "1.2.3": 1
   },
   "mjsnet.ubuntu.amd64.deb": {
    "1.2.0": 2,
    "1.2.1": 0,
-   "1.2.2": 1
+   "1.2.2": 1,
+   "1.2.3": 1
   },
   "mjsnet.ubuntu.arm64.deb": {
    "1.2.0": 2,
    "1.2.1": 0,
-   "1.2.2": 2
+   "1.2.2": 2,
+   "1.2.3": 1
   },
   "omninet.el10.aarch64.rpm": {
    "1.0.0": 2,
@@ -352,25 +364,29 @@
    "1.0.0": 1,
    "1.1.1": 1,
    "1.2.0": 2,
-   "1.2.2": 0
+   "1.2.2": 0,
+   "1.2.3": 1
   },
   "update-linux-aarch64.json": {
    "1.0.0": 2,
    "1.1.1": 3,
    "1.2.0": 2,
-   "1.2.2": 0
+   "1.2.2": 0,
+   "1.2.3": 1
   },
   "update-linux-x86_64-deb.json": {
    "1.0.0": 2,
    "1.1.1": 1,
    "1.2.0": 2,
-   "1.2.2": 0
+   "1.2.2": 0,
+   "1.2.3": 1
   },
   "update-linux-x86_64.json": {
    "1.0.0": 2,
    "1.1.1": 2,
    "1.2.0": 2,
-   "1.2.2": 0
+   "1.2.2": 0,
+   "1.2.3": 1
   },
   "update-macos-arm64.json": {
    "1.0.0": 4,
@@ -379,6 +395,7 @@
    "1.2.0": 1,
    "1.2.2": 0,
    "1.2.3": 2,
+   "1.2.4": 1,
    "unknown": 0
   },
   "update-macos-x86_64.json": {
@@ -386,22 +403,25 @@
    "1.1.1": 1,
    "1.2.0": 2,
    "1.2.2": 0,
-   "1.2.3": 1
+   "1.2.3": 1,
+   "1.2.4": 0
   },
   "update-windows-arm64.json": {
    "1.1.0": 2,
    "1.1.1": 1,
    "1.2.0": 2,
-   "1.2.2": 0
+   "1.2.2": 0,
+   "1.2.3": 1
   },
   "update-windows-x64.json": {
    "1.0.0": 1,
    "1.1.0": 2,
    "1.1.1": 2,
    "1.2.0": 3,
-   "1.2.2": 0
+   "1.2.2": 0,
+   "1.2.3": 1
   }
  },
  "since": "2026-11-22",
- "updated": "2026-11-30T01:02:10+00:00"
+ "updated": "2026-11-30T03:33:49+00:00"
 }
