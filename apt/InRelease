@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: MJSNet
+Label: MJSNet
+Date: Mon, 30 Nov 2026 01:10:42 UTC
+Architectures: amd64 arm64
+Description: MJSNet apt repository
+MD5Sum:
+ 32b75003bde959f21911e65d7bc27032 1884 Packages
+ c15fe9942e20e58ff69733e0fb61cb29 743 Packages.gz
+SHA256:
+ 090dcd363d8afd658e8c6d712c6b307d5adfbc47517693a62cb71f840cc1d0fc 1884 Packages
+ febd7aff5a41c3a580895a32d0b5102b4e34717fa6111a7f259f7acc96f8fc9e 743 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEzlbfRHdQ/yvFytwwL9CJYVdX0xkFAmsMzRIACgkQL9CJYVdX
+0xki8BAAjXv+D6ete1R2/A0UzoNga6nKdRyQv+LXD8RXkR8y0SyTEkf9PWsJLw5k
+ljf8+P7Yqn/CWj2guAoW+eiMAcBZHBCbYS/ajj+1HJRwTrXnMl8RkAuSTgwpnMFM
+heX71Viie6TkBi7yaeVMu998hM2yt7ISUZoqpL4jfYLh6dNQkvcOtrrxzLeFNSa2
+GPdMXSvhB1aDlLKPK4nMU5I0MiYp78r4t0rR9mRBzeCOLBD8edFdZjrXqcKdgpjX
+3BR6Xndz4onVVZHqHnOkmVIPfs+Nh6e+Rl4qImBPv480XM74L534hGTEIUUqUjPl
+qbyh/WUADbuEcvNtb/cNkq0+z5Jcyi5UIhC5wPM48AbyKbvZuTnM48to6ibRcALD
+cFg/co/+l8eFyksxS/0a5dNASJRGn8zXiK3UVRxm1pvOZQ+LNUOL+SaZdk1gLiaG
+w7jwelMCiRHjVh9sZlOMjHNupMTLBkMzjXmex5KGg6gKZ35HhI2VMQgS1NrdMUjq
+uBVRyg7yXn3aH7Qvst+zjLsrmI2fdQ0yjN7ZRXTecxPklWfrvxYcpuEPRHDYtaSS
+5netlL8+CfX1VMuIwSCewOfsXXGvK7sli8vXd2VvyR5kUedglg7yunILRlcq69oC
+KNMMjTkjg/Pgt8cJM1uEE0R3uKPlpYkFGveI8hChGM/S83oNdgU=
+=3Gwg
+-----END PGP SIGNATURE-----

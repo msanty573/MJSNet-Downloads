@@ -1,0 +1,42 @@
+Package: mjsnet
+Version: 1.3.0-1
+Architecture: arm64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 230034
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Breaks: omninet (<< 1.3.0-1)
+Replaces: omninet (<< 1.3.0-1)
+Filename: ./mjsnet-1.3.0-1.ubuntu.arm64.deb
+Size: 65832124
+MD5sum: 4fa188d1145e7a128224bf56bae7b3d0
+SHA1: fa643f9f5caff8e3a78689535ee24fc0c9f00932
+SHA256: df7a05aafde43ff8afc21ab262be17e264253a98ab821210ce91db35c83223f1
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsnet/
+Description: See every device on your network and what it exposes
+ MJSNet finds every device on your network, identifies its maker, model and
+ operating system, lists its open ports, checks for security issues and
+ known vulnerabilities, maps mesh networks and exports PDF, Excel and CSV.
+
+Package: mjsnet
+Version: 1.3.0-1
+Architecture: amd64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 225232
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Breaks: omninet (<< 1.3.0-1)
+Replaces: omninet (<< 1.3.0-1)
+Filename: ./mjsnet-1.3.0-1.ubuntu.amd64.deb
+Size: 69818924
+MD5sum: 71df90da13c18e4ab873b38238a5b67c
+SHA1: c6feaad8860bef6645f9974b2c524cfa2e8d673a
+SHA256: a81b9e2c30826e402aac1fea6d38999f9aa35b67556c05116dab52b1f3ff9971
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsnet/
+Description: See every device on your network and what it exposes
+ MJSNet finds every device on your network, identifies its maker, model and
+ operating system, lists its open ports, checks for security issues and
+ known vulnerabilities, maps mesh networks and exports PDF, Excel and CSV.
+

@@ -1,0 +1,11 @@
+Origin: MJSNet
+Label: MJSNet
+Date: Mon, 30 Nov 2026 01:10:42 UTC
+Architectures: amd64 arm64
+Description: MJSNet apt repository
+MD5Sum:
+ 32b75003bde959f21911e65d7bc27032 1884 Packages
+ c15fe9942e20e58ff69733e0fb61cb29 743 Packages.gz
+SHA256:
+ 090dcd363d8afd658e8c6d712c6b307d5adfbc47517693a62cb71f840cc1d0fc 1884 Packages
+ febd7aff5a41c3a580895a32d0b5102b4e34717fa6111a7f259f7acc96f8fc9e 743 Packages.gz
