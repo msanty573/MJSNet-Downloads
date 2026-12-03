@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:44:15+00:00",
+ "updated": "2026-12-03T05:18:56+00:00",
  "since": "2026-11-22",
  "downloads": 112,
  "by_platform": {
@@ -42,14 +42,14 @@
   "omninet.ubuntu.amd64.deb": 5,
   "omninet.ubuntu.arm64.deb": 3
  },
- "update_checks": 68,
+ "update_checks": 70,
  "update_checks_by_file": {
   "update-linux-aarch64-deb.json": 6,
   "update-linux-aarch64.json": 9,
   "update-linux-x86_64-deb.json": 7,
   "update-linux-x86_64.json": 9,
-  "update-macos-arm64.json": 13,
-  "update-macos-x86_64.json": 7,
+  "update-macos-arm64.json": 14,
+  "update-macos-x86_64.json": 8,
   "update-windows-arm64.json": 7,
   "update-windows-x64.json": 10
  },
@@ -109,6 +109,11 @@
    "date": "2026-12-02",
    "downloads": 112,
    "update_checks": 68
+  },
+  {
+   "date": "2026-12-03",
+   "downloads": 112,
+   "update_checks": 70
   }
  ]
 }
