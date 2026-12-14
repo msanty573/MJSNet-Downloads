@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T14:36:38+00:00",
+ "updated": "2026-12-14T05:45:22+00:00",
  "since": "2026-11-22",
- "downloads": 125,
+ "downloads": 126,
  "by_platform": {
   "Linux": 59,
-  "Windows": 40,
+  "Windows": 41,
   "macOS": 26
  },
  "by_version": {
@@ -14,7 +14,7 @@
   "1.1.1": 12,
   "1.1.0": 3,
   "1.0.0": 22,
-  "unknown": 27
+  "unknown": 28
  },
  "by_file": {
   "MJSNet-linux-aarch64.tar.gz": 7,
@@ -22,7 +22,7 @@
   "MJSNet-macOS-arm64.dmg": 9,
   "MJSNet-macOS-x86_64.dmg": 7,
   "MJSNet-Setup-arm64.exe": 7,
-  "MJSNet-Setup-x64.exe": 8,
+  "MJSNet-Setup-x64.exe": 9,
   "MJSNet-windows-arm64-portable.zip": 6,
   "MJSNet-windows-x64-portable.zip": 7,
   "mjsnet.el10.aarch64.rpm": 6,
@@ -163,6 +163,11 @@
   {
    "date": "2026-12-13",
    "downloads": 125,
+   "update_checks": 78
+  },
+  {
+   "date": "2026-12-14",
+   "downloads": 126,
    "update_checks": 78
   }
  ]

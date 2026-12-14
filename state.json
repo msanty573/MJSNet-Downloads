@@ -7,7 +7,7 @@
    "version": null
   },
   "MJSNet-Setup-x64.exe": {
-   "count": 3,
+   "count": 4,
    "id": 810691436,
    "uploaded": "2026-11-30T01:58:19Z",
    "version": null
@@ -303,6 +303,11 @@
    "date": "2026-12-13",
    "downloads": 125,
    "update_checks": 78
+  },
+  {
+   "date": "2026-12-14",
+   "downloads": 126,
+   "update_checks": 78
   }
  ],
  "retired": {
@@ -488,5 +493,5 @@
   }
  },
  "since": "2026-11-22",
- "updated": "2026-12-13T14:36:38+00:00"
+ "updated": "2026-12-14T05:45:22+00:00"
 }
