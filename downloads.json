@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:31:47+00:00",
+ "updated": "2026-12-20T22:35:25+00:00",
  "since": "2026-11-22",
  "downloads": 127,
  "by_platform": {
@@ -43,16 +43,16 @@
   "omninet.ubuntu.amd64.deb": 5,
   "omninet.ubuntu.arm64.deb": 3
  },
- "update_checks": 80,
+ "update_checks": 88,
  "update_checks_by_file": {
-  "update-linux-aarch64-deb.json": 7,
-  "update-linux-aarch64.json": 10,
-  "update-linux-x86_64-deb.json": 8,
-  "update-linux-x86_64.json": 10,
-  "update-macos-arm64.json": 16,
-  "update-macos-x86_64.json": 9,
-  "update-windows-arm64.json": 8,
-  "update-windows-x64.json": 12
+  "update-linux-aarch64-deb.json": 8,
+  "update-linux-aarch64.json": 11,
+  "update-linux-x86_64-deb.json": 9,
+  "update-linux-x86_64.json": 11,
+  "update-macos-arm64.json": 17,
+  "update-macos-x86_64.json": 10,
+  "update-windows-arm64.json": 9,
+  "update-windows-x64.json": 13
  },
  "note": "downloads = installers and packages downloaded from the downloads page (not installs from the dnf/apt repositories); update_checks = times an installed copy checked for updates",
  "history": [
@@ -199,7 +199,7 @@
   {
    "date": "2026-12-20",
    "downloads": 127,
-   "update_checks": 80
+   "update_checks": 88
   }
  ]
 }
