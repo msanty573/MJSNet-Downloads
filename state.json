@@ -7,7 +7,7 @@
    "version": null
   },
   "MJSNet-Setup-x64.exe": {
-   "count": 4,
+   "count": 5,
    "id": 810691436,
    "uploaded": "2026-11-30T01:58:19Z",
    "version": null
@@ -169,7 +169,7 @@
    "version": null
   },
   "update-macos-arm64.json": {
-   "count": 3,
+   "count": 4,
    "id": 810548012,
    "uploaded": "2026-11-30T01:04:25Z",
    "version": null
@@ -187,7 +187,7 @@
    "version": null
   },
   "update-windows-x64.json": {
-   "count": 2,
+   "count": 3,
    "id": 810691914,
    "uploaded": "2026-11-30T01:58:23Z",
    "version": null
@@ -336,8 +336,8 @@
   },
   {
    "date": "2026-12-20",
-   "downloads": 126,
-   "update_checks": 78
+   "downloads": 127,
+   "update_checks": 80
   }
  ],
  "retired": {
@@ -523,5 +523,5 @@
   }
  },
  "since": "2026-11-22",
- "updated": "2026-12-20T01:14:34+00:00"
+ "updated": "2026-12-20T13:34:36+00:00"
 }
