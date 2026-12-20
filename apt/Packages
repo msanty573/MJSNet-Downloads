@@ -1,0 +1,38 @@
+Package: mjsnet
+Version: 1.3.1-1
+Architecture: amd64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 225236
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Filename: ./mjsnet-1.3.1-1.ubuntu.amd64.deb
+Size: 69825572
+MD5sum: 79704abb5f37b32906a3b4e9f1c974f1
+SHA1: ae8a8023e2d849a3405720d1b60028f83e4bb79a
+SHA256: c682b9ea3567385c8a56701697b1d4ac166c3a955d1640d5b49d38e11a7273b4
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsnet/
+Description: See every device on your network and what it exposes
+ MJSNet finds every device on your network, identifies its maker, model and
+ operating system, lists its open ports, checks for security issues and
+ known vulnerabilities, maps mesh networks and exports PDF, Excel and CSV.
+
+Package: mjsnet
+Version: 1.3.1-1
+Architecture: arm64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 229971
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Filename: ./mjsnet-1.3.1-1.ubuntu.arm64.deb
+Size: 65830388
+MD5sum: 67735c2c92e5cfac71bb6986ea36ea8a
+SHA1: 49038b75febd2a27f69f31a23c763b70c68fea1c
+SHA256: bc80afd8587c9fb625490dca932fe2ce20a1b2b7b3263172a7a08382b3023cbc
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsnet/
+Description: See every device on your network and what it exposes
+ MJSNet finds every device on your network, identifies its maker, model and
+ operating system, lists its open ports, checks for security issues and
+ known vulnerabilities, maps mesh networks and exports PDF, Excel and CSV.
+
