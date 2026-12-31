@@ -1,49 +1,49 @@
 {
  "assets": {
   "MJSNet-Setup-arm64.exe": {
-   "count": 0,
+   "count": 2,
    "id": 912231082,
    "uploaded": "2026-12-20T19:33:59Z",
    "version": "1.3.1"
   },
   "MJSNet-Setup-x64.exe": {
-   "count": 0,
+   "count": 2,
    "id": 912234340,
    "uploaded": "2026-12-20T19:34:49Z",
    "version": "1.3.1"
   },
   "MJSNet-linux-aarch64.tar.gz": {
-   "count": 0,
+   "count": 1,
    "id": 912229252,
    "uploaded": "2026-12-20T19:33:40Z",
    "version": "1.3.1"
   },
   "MJSNet-linux-x86_64.tar.gz": {
-   "count": 0,
+   "count": 1,
    "id": 912234239,
    "uploaded": "2026-12-20T19:34:55Z",
    "version": "1.3.1"
   },
   "MJSNet-macOS-arm64.dmg": {
-   "count": 0,
+   "count": 1,
    "id": 912198635,
    "uploaded": "2026-12-20T19:25:34Z",
    "version": "1.3.1"
   },
   "MJSNet-macOS-x86_64.dmg": {
-   "count": 0,
+   "count": 1,
    "id": 912232458,
    "uploaded": "2026-12-20T19:34:23Z",
    "version": "1.3.1"
   },
   "MJSNet-windows-arm64-portable.zip": {
-   "count": 0,
+   "count": 1,
    "id": 912231095,
    "uploaded": "2026-12-20T19:34:01Z",
    "version": "1.3.1"
   },
   "MJSNet-windows-x64-portable.zip": {
-   "count": 0,
+   "count": 1,
    "id": 912234341,
    "uploaded": "2026-12-20T19:34:52Z",
    "version": "1.3.1"
@@ -97,25 +97,25 @@
    "version": "1.1.1"
   },
   "mjsnet.el10.aarch64.rpm": {
-   "count": 0,
+   "count": 1,
    "id": 912229258,
    "uploaded": "2026-12-20T19:33:37Z",
    "version": "1.3.1"
   },
   "mjsnet.el10.x86_64.rpm": {
-   "count": 0,
+   "count": 1,
    "id": 912234237,
    "uploaded": "2026-12-20T19:34:53Z",
    "version": "1.3.1"
   },
   "mjsnet.ubuntu.amd64.deb": {
-   "count": 0,
+   "count": 1,
    "id": 912234015,
    "uploaded": "2026-12-20T19:34:45Z",
    "version": "1.3.1"
   },
   "mjsnet.ubuntu.arm64.deb": {
-   "count": 0,
+   "count": 1,
    "id": 912227641,
    "uploaded": "2026-12-20T19:33:14Z",
    "version": "1.3.1"
@@ -145,49 +145,49 @@
    "version": "1.1.1"
   },
   "update-linux-aarch64-deb.json": {
-   "count": 1,
+   "count": 2,
    "id": 912228725,
    "uploaded": "2026-12-20T19:33:17Z",
    "version": "1.3.1"
   },
   "update-linux-aarch64.json": {
-   "count": 1,
+   "count": 2,
    "id": 912230360,
    "uploaded": "2026-12-20T19:33:43Z",
    "version": "1.3.1"
   },
   "update-linux-x86_64-deb.json": {
-   "count": 1,
+   "count": 2,
    "id": 912234740,
    "uploaded": "2026-12-20T19:34:47Z",
    "version": "1.3.1"
   },
   "update-linux-x86_64.json": {
-   "count": 1,
+   "count": 2,
    "id": 912235463,
    "uploaded": "2026-12-20T19:35:00Z",
    "version": "1.3.1"
   },
   "update-macos-arm64.json": {
-   "count": 1,
+   "count": 2,
    "id": 912199428,
    "uploaded": "2026-12-20T19:25:37Z",
    "version": "1.3.1"
   },
   "update-macos-x86_64.json": {
-   "count": 1,
+   "count": 2,
    "id": 912233367,
    "uploaded": "2026-12-20T19:34:26Z",
    "version": "1.3.1"
   },
   "update-windows-arm64.json": {
-   "count": 1,
+   "count": 2,
    "id": 912231798,
    "uploaded": "2026-12-20T19:34:04Z",
    "version": "1.3.1"
   },
   "update-windows-x64.json": {
-   "count": 1,
+   "count": 4,
    "id": 912235171,
    "uploaded": "2026-12-20T19:34:54Z",
    "version": "1.3.1"
@@ -388,6 +388,11 @@
    "date": "2026-12-30",
    "downloads": 127,
    "update_checks": 88
+  },
+  {
+   "date": "2026-12-31",
+   "downloads": 141,
+   "update_checks": 98
   }
  ],
  "retired": {
@@ -591,5 +596,5 @@
   }
  },
  "since": "2026-11-22",
- "updated": "2026-12-30T02:01:40+00:00"
+ "updated": "2026-12-31T06:55:17+00:00"
 }
