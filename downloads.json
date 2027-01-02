@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:55:16+00:00",
+ "updated": "2027-01-02T01:20:49+00:00",
  "since": "2026-11-22",
  "downloads": 141,
  "by_platform": {
@@ -259,6 +259,11 @@
   },
   {
    "date": "2027-01-01",
+   "downloads": 141,
+   "update_checks": 98
+  },
+  {
+   "date": "2027-01-02",
    "downloads": 141,
    "update_checks": 98
   }
